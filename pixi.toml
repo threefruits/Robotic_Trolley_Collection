@@ -1,0 +1,43 @@
+[workspace]
+name = "trolley-collection"
+channels = ["conda-forge"]
+platforms = ["osx-arm64", "osx-64", "linux-64", "linux-aarch64"]
+
+[dependencies]
+python = "3.12.*"
+cmake = "3.31.*"
+ninja = ">=1.11"
+git = ">=2.40"
+curl = ">=8"
+nodejs = "22.*"
+ffmpeg = { version = "7.*", build = "gpl*" }
+
+[target.linux.dependencies]
+c-compiler = "*"
+cxx-compiler = "*"
+
+[pypi-dependencies]
+casadi = "==3.7.2"
+numpy = ">=1.26"
+scipy = ">=1.13"
+matplotlib = ">=3.8"
+cython = ">=3"
+deprecated = ">=1.2"
+
+[activation.env]
+PYTHONNOUSERSITE = "1"
+MPLBACKEND = "Agg"
+
+[tasks]
+setup = { depends-on = ["build", "media"] }
+build = "./scripts/bootstrap.sh"
+media = "./scripts/media.sh"
+single = "./scripts/single.sh"
+together = "./scripts/together.sh"
+pipeline = "./scripts/pipeline.sh"
+simulate = "./scripts/run.sh"
+test = { cmd = "ctest --test-dir build-pixi.nosync --output-on-failure", depends-on = ["build"] }
+plots = "python scripts/diagnostics.py"
+video = "./scripts/media.sh movie"
+replay = "./scripts/media.sh replay"
+check-replay = "./scripts/media.sh check-replay"

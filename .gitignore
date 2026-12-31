@@ -1,0 +1,8 @@
+/.deps/
+/build*/
+/tmp/
+.DS_Store
+__pycache__/
+/.deps.nosync/
+/.pixi/
+/output/**/replay.json

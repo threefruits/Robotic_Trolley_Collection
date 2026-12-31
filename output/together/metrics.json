@@ -1,0 +1,18 @@
+{
+  "stacked": 10,
+  "duration_s": 47.600000,
+  "transport_start_s": 0.000000,
+  "min_pedestrian_gap_m": 0.455790,
+  "min_fixed_gap_m": 0.528868,
+  "nominal_separation_m": 3.726667,
+  "mean_abs_spacing_error_m": 0.001394,
+  "max_abs_spacing_error_m": 0.005571,
+  "mean_cross_track_m": 0.031430,
+  "max_abs_bearing_deg": 34.264722,
+  "wait_events": 3,
+  "waiting_s": 6.000000,
+  "goal_error_m": 0.210457,
+  "hybrid_astar_expansions": 240,
+  "acados_calls": 955,
+  "cold_retries": 0
+}

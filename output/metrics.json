@@ -1,0 +1,23 @@
+{
+  "stacked": 10,
+  "duration_s": 604.700000,
+  "transport_start_s": 561.100000,
+  "min_pedestrian_gap_m": 0.230509,
+  "min_fixed_gap_m": 0.038815,
+  "max_grasp_error_m": 0.039937,
+  "max_insertion_error_m": 0.032904,
+  "max_contact_yaw_deg": 1.741492,
+  "max_docking_view_deg": 8.246151,
+  "min_obstacle_cbf_m2": 0.000000,
+  "nominal_separation_m": 3.726667,
+  "mean_abs_spacing_error_m": 0.002784,
+  "max_abs_spacing_error_m": 0.032273,
+  "mean_cross_track_m": 0.024818,
+  "max_abs_bearing_deg": 34.613938,
+  "wait_events": 2,
+  "waiting_s": 3.600000,
+  "goal_error_m": 0.200877,
+  "hybrid_astar_expansions": 157,
+  "acados_calls": 6495,
+  "cold_retries": 1
+}
